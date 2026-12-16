@@ -1,0 +1,22 @@
+{
+  ".gitattributes": "d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c",
+  ".github/workflows/verify.yml": "b79918970b5d9954bc1298a3a018458cf68fa96bdc7a58dfacd13330d9e49463",
+  ".gitignore": "71504aa145a3e74057c2f2eb5990c8c27b72084aa4733c2aa4d7d6b6bca1b32a",
+  "CITATION.cff": "b079713395a7271e419e2f31b8f4b11fcbf9584c3065bb1a236a1242170aa995",
+  "LICENSE": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+  "MaximalUnramified.lean": "5a27a7cd71e10e099a06d292f89ae24c2aebba4af57e926eb55479b3d6bc57b1",
+  "MaximalUnramified/Basic.lean": "d17077eee94eb7cf6cb655a84e95e5987ca1e063296b5dd8fd74af4e3095d5b2",
+  "MaximalUnramified/Compositum.lean": "ef1286b117b71a2bb206dbc40146c9ffcf0c01a326bc4c54412b65edf8e86e2c",
+  "MaximalUnramified/GaloisGroup.lean": "87c6052bfc47750edb885b1002ba3064bfd02be635c9c84663d0b411a7ef7363",
+  "MaximalUnramified/Inertia.lean": "432b23b80020dbd0dadb91298ec2b6535e7ba20ea36e0473855c0db2506c0210",
+  "MaximalUnramified/Outside.lean": "68ad3cc22c14ec73e2cbcb4a613764678364e50a5b8926ad1473f1d5b1d6d4f2",
+  "MaximalUnramified/SqrtNegFive.lean": "15b44c52a78b53d309b9ae61985c41129170e50b8272df4bb37a29a3093c9be9",
+  "MaximalUnramified/UnramifiedRings.lean": "45105e04ca848ca7d254fdec22938528498e24fdacc58812dc60a2aa30842916",
+  "README.md": "ae7dd601c6ae106f8f302d7c7cddad1e3705be6b44a309b5f45ac6ab4cdac1a7",
+  "lake-manifest.json": "92f3a1849a63bd8581b7e82fb257997f6b644327be9597fce1bb9c88f516453c",
+  "lakefile.toml": "3133ab9f7b095068f513d29b949f62d767bcdc17a5753dcc80eede11048e2214",
+  "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+  "scripts/Inspect.lean.in": "36e80ae9b2831ac6eebb43d43644d8c039de8957d7e91650797135a9df3fe27f",
+  "scripts/audit.py": "1061e3028f048a09071ea6890667a34456a06f0b1652781a17f4f780ecc20798",
+  "scripts/declarations.json": "f9ba8272880650368f948bb72d8ea47587862c5300a152408e93a36df1739565"
+}
